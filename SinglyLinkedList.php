@@ -109,15 +109,15 @@ class SortedLinkedList implements IteratorAggregate {
 
 // ------------------------
 // Example usage:
-$list = new SortedLinkedList();
-$list->add(5);
-$list->add(2);
-$list->add(8);
-$list->add(1);
+// $list = new SortedLinkedList();
+// $list->add(5);
+// $list->add(2);
+// $list->add(8);
+// $list->add(1);
 
-foreach ($list as $value) {
-    echo $value . PHP_EOL;
-}
+// foreach ($list as $value) {
+//     echo $value . PHP_EOL;
+// }
 
 // Output:
 // 1
